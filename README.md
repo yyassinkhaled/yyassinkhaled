@@ -2,7 +2,7 @@
 
 # Hi there, I'm Khaled 👋
 
-### Developer • Lifelong learner
+
 
 [![Java](https://img.shields.io/badge/Java-OOP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![SQL](https://img.shields.io/badge/SQL-Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
